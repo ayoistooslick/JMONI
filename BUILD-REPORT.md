@@ -4,8 +4,8 @@ Date: 25 December 2026
 
 ## Release
 
-- APK: `dist/JMONI-1.2.0.apk` (2,368,284 bytes)
-- SHA-256: `0b28d9a1082d41ca4c9ccf080001cd9f06f740ec23404f70059986ebce0c71a7`
+- APK: `dist/JMONI-1.2.0.apk` (2,384,668 bytes)
+- SHA-256: `4c8cada7cc8ecf08d43c5ad9bb421821a33379f2a01f0668e827e51d2abb37b6`
 - Package: `ng.jmoni.app`
 - Version: 1.2.0 (versionCode 3), minSdk 29, targetSdk 35, compileSdk 35
 - Signature: APK Signature Scheme v2 verified; signer `CN=JMONI, OU=Mobile, O=JMONI, L=Lagos, C=NG`;
