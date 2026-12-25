@@ -7,7 +7,7 @@ The JMONI relay holds provider credentials for SMS alerts and live account name 
 ## Deliverables (v1.2.0)
 
 - `dist/JMONI-1.2.0.apk` — signed release APK (R8 minified), package `ng.jmoni.app`, version 1.2.0 (versionCode 3)
-- SHA-256: `0b28d9a1082d41ca4c9ccf080001cd9f06f740ec23404f70059986ebce0c71a7` (2,368,284 bytes)
+- SHA-256: `4c8cada7cc8ecf08d43c5ad9bb421821a33379f2a01f0668e827e51d2abb37b6` (2,384,668 bytes)
 - Android 10+ (minSdk 29, targetSdk 35), permissions: `INTERNET` plus the AndroidX internal permission
 - Relay: `https://jmoni-sms-relay-oozp2h.freebuff.site` (Cloudflare Worker + D1; relay entrypoint in `relay/`, full source in the source archive)
 - Preview gallery: `https://jmoni-preview-gallery-zssqba.freebuff.site`
